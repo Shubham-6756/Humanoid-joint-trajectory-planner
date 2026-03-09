@@ -1,0 +1,38 @@
+{
+    "start_pose": {
+        "head_yaw": 0,
+        "head_pitch": 0,
+        "left_shoulder_pitch": 10,
+        "left_shoulder_roll": 5,
+        "left_elbow_yaw": 0,
+        "left_elbow_roll": 15,
+        "right_shoulder_pitch": 10,
+        "right_shoulder_roll": -5,
+        "right_elbow_yaw": 0,
+        "right_elbow_roll": -15,
+        "left_hip_pitch": 0,
+        "left_knee_pitch": 5,
+        "left_ankle_pitch": -5,
+        "right_hip_pitch": 0,
+        "right_knee_pitch": 5,
+        "right_ankle_pitch": -5
+    },
+    "target_pose": {
+        "head_yaw": 20,
+        "head_pitch": 10,
+        "left_shoulder_pitch": 45,
+        "left_shoulder_roll": 20,
+        "left_elbow_yaw": 10,
+        "left_elbow_roll": 50,
+        "right_shoulder_pitch": 45,
+        "right_shoulder_roll": -20,
+        "right_elbow_yaw": -10,
+        "right_elbow_roll": -50,
+        "left_hip_pitch": 15,
+        "left_knee_pitch": 30,
+        "left_ankle_pitch": -10,
+        "right_hip_pitch": 15,
+        "right_knee_pitch": 30,
+        "right_ankle_pitch": -10
+    }
+}
